@@ -35,7 +35,7 @@ This plugin runs in the MoleditPy environment:
 1. Copy or symlink `camera_position_setter.py` into your MoleditPy plugin directory:
    * **Windows**: `C:\Users\<YourName>\.moleditpy\plugins\`
    * **Linux / macOS**: `~/.moleditpy/plugins/`
-2. Start MoleditPy (or click **Plugins > Reload All Plugins**).
+2. Start MoleditPy (or click **Reload Plugins** in **Plugins > Plugin Manager...**).
 3. Access the tool via **View > Camera Position Setter...**.
 
 ## Usage
